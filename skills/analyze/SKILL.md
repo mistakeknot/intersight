@@ -10,6 +10,16 @@ allowed-tools: ["Bash", "Read", "Write", "mcp__playwright*"]
 
 Analyze a website and extract its design system as W3C DTCG tokens.
 
+## Codex resource resolution
+
+Resolve this `SKILL.md` symlink before locating resources. The plugin root is
+two directories above the skill directory; use that absolute path in place of
+`${CLAUDE_PLUGIN_ROOT}` in the examples below. Keep the target project's working
+directory. Discover the available browser tools and follow their documented APIs;
+the `browser_evaluate` names below describe Playwright operations, not universal
+Codex tool names. Report missing extraction capabilities in phase coverage rather
+than inventing tokens or silently installing a browser integration.
+
 ## Arguments
 
 Parse the user's arguments from `$ARGUMENTS`:
