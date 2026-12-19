@@ -37,6 +37,9 @@ def test_aleph_design_audit_and_shim_contract(skills_dir):
         txt = p.read_text(encoding="utf-8")
         assert "intercache" not in txt.lower(), f"Deprecated intercache ref in {p.name}"
         assert not re.search(r"/(?:home|Users|root)/[A-Za-z0-9._-]+/", txt)
+    proto_txt = proto.read_text(encoding="utf-8")
+    assert "Add `preflight` to `phases_completed`." in proto_txt
+    assert "Add `synthesis` to `phases_completed`." in proto_txt
     shim = (skills_dir / "analyze" / "SKILL.md").read_text(encoding="utf-8")
     assert len(shim.encode("utf-8")) <= 2048
     assert "intersight:aleph-design-audit" in shim

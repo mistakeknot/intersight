@@ -90,6 +90,7 @@ Parse the result:
 
 Also check meta robots tag after page navigation (in Phase 1).
 
+Add `preflight` to `phases_completed`.
 
 ## Phase 1: Setup
 
@@ -434,6 +435,7 @@ where `<domain>` is the URL's hostname with dots replaced by dashes, and `<times
 
 Tell the user: "Output written to: [filepath]"
 
+Add `synthesis` to `phases_completed`.
 
 ## Multi-Page Analysis
 
